@@ -1,3 +1,5 @@
+![AI-ASSISTANTS-ECOSYSTEM — project banner](assets/banner.svg)
+
 # 🌐 AI-ASSISTANTS-ECOSYSTEM
 
 ![Ecosystem](https://img.shields.io/badge/Ecosystem-Master_Hub-0A0A0A?style=for-the-badge&logo=icloud)
